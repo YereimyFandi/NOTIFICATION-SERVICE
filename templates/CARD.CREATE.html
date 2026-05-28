@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta creada - PigBank</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background-color: #9C27B0; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background-color: #f9f9f9; }
+        .card-info { background-color: #e8eaf6; padding: 15px; border-radius: 8px; margin: 15px 0; }
+        .footer { text-align: center; padding: 10px; font-size: 12px; color: #777; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💳 Nueva tarjeta {{type}}</h1>
+        </div>
+        <div class="content">
+            <h2>¡Hola {{fullName}}!</h2>
+            <p>Tu nueva tarjeta ha sido creada exitosamente.</p>
+            <div class="card-info">
+                <p><strong>🔹 Tipo de tarjeta:</strong> {{type}}</p>
+                <p><strong>💰 Monto inicial:</strong> ${{amount}}</p>
+                <p><strong>📅 Fecha de creación:</strong> {{date}}</p>
+            </div>
+            <p>Tu tarjeta está lista para ser usada.</p>
+            <p>¡Disfruta de tus transacciones!</p>
+        </div>
+        <div class="footer">
+            <p>PigBank - Tu banco digital de confianza</p>
+        </div>
+    </div>
+</body>
+</html>
